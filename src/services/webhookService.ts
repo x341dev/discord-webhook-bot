@@ -5,7 +5,7 @@ type WebhookParent = TextChannel | ForumChannel | NewsChannel;
 const getWebhookName = (threadId: string) => `GitHub_${threadId}`;
 
 export function buildGitHubWebhookUrl(webhookId: string, webhookToken: string, threadId: string): string {
-    return `https://discord.com/api/webhooks/${webhookId}/${webhookToken}?thread_id=${threadId}`;
+    return `https://discord.com/api/webhooks/${webhookId}/${webhookToken}/github?thread_id=${threadId}`;
 }
 
 export async function findThreadWebhook(thread: ThreadChannel) {
